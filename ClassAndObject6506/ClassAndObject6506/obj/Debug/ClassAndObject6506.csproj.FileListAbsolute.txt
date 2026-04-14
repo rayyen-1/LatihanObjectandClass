@@ -1,0 +1,8 @@
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\bin\Debug\ClassAndObject6506.exe.config
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\bin\Debug\ClassAndObject6506.exe
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\bin\Debug\ClassAndObject6506.pdb
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\obj\Debug\ClassAndObject6506.csproj.AssemblyReference.cache
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\obj\Debug\ClassAndObject6506.csproj.SuggestedBindingRedirects.cache
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\obj\Debug\ClassAndObject6506.csproj.CoreCompileInputs.cache
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\obj\Debug\ClassAndObject6506.exe
+D:\25.11.6506\ClassAndObject6506\ClassAndObject6506\obj\Debug\ClassAndObject6506.pdb
